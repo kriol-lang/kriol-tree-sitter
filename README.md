@@ -11,11 +11,12 @@ npm test
 ```
 
 The keywords, builtin types, booleans and builtin functions follow
-[kriol-syntax](https://github.com/kriol-lang/kriol-syntax), the single source
-of the language syntax. `npm test` fails when `grammar.js` or
-`queries/highlights.scm` disagree with it (`npm run test:syntax` runs only that
-check). After the language changes, update the `kriol-syntax` version in
-`package.json` and then the grammar and the queries.
+[kriol-syntax](https://github.com/kriol-lang/kriol/tree/main/syntax), the single
+source of the language syntax, which ships with every compiler release. `npm test`
+fails when `grammar.js` or `queries/highlights.scm` disagree with it
+(`npm run test:syntax` runs only that check). After the language changes, point
+`kriol-syntax` in `package.json` at the `kriol-syntax-<version>.tgz` of the
+compiler release that has the change, then update the grammar and the queries.
 
 Build an optional browser/WASM parser:
 
